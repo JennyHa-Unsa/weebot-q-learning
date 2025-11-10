@@ -1,0 +1,58 @@
+#VRML_SIM R2020b utf8
+WorldInfo {
+  coordinateSystem "NUE"
+}
+Viewpoint {
+  orientation -0.12031339825049239 0.9169919273470218 0.38032945111023514 2.56087749835013
+  position 0.5484604730311127 0.8896807272988295 -0.921889563446361
+}
+TexturedBackground {
+}
+DEF Goal RoCKInAX01 {
+  translation 0.000760217 0.0209336 -0.0534379
+  rotation 0.22810158070487907 -0.9734239160433784 -0.020385008087054873 -0.17011902168969048
+  name "Goal"
+}
+RoCKInAX01 {
+  translation 0.206973 0.0199608 0.0268763
+  rotation -1.501677050636319e-15 1 -4.654029679232012e-17 0.06603870066263702
+  name "Obstacle"
+  color 1 0.2 0.2
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation 0 0 0.01
+  floorAppearance PBRAppearance {
+    roughness 1
+    roughnessMap ImageTexture {
+      url [
+        "textures/parquetry/chequered_parquetry_roughness.jpg"
+      ]
+    }
+    metalness 0
+    normalMap ImageTexture {
+      url [
+        "textures/parquetry/chequered_parquetry_normal.jpg"
+      ]
+    }
+    occlusionMap ImageTexture {
+      url [
+        "textures/parquetry/chequered_parquetry_occlusion.jpg"
+      ]
+    }
+  }
+  wallAppearance BrushedAluminium {
+    colorOverride 1 0 1
+  }
+}
+E-puck {
+  hidden position_0_0 414.5247501716294
+  hidden position_0_1 461.5324117781297
+  hidden rotation_1 1 0 0 0.16548010222328596
+  hidden rotation_2 0.9999999999999999 0 0 3.4233009531597003
+  translation 0 0 -0.4
+  rotation 0.021796621942691795 -0.999666141176272 -0.013874921896324064 2.7798541440236835
+  controller "q_learning_epuck"
+  supervisor TRUE
+}
